@@ -1,0 +1,5 @@
+{
+  "name": "Off-Grid: Space Weather Station",
+  "description": "AI-powered space weather operations advisor for drone pilots, ham radio operators, and aurora chasers. Translates technical NOAA data into actionable Green/Yellow/Red guidance.",
+  "requestFramePermissions": []
+}
